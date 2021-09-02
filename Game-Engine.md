@@ -35,6 +35,7 @@ applyForces([Force] forces) - Several forces can be qued.
 getForces() -> [Force]
 Double mass
 2DVec Inertia
+Bool embeded - A body can be embeded in another rigidbody.
 }
 ```
 
