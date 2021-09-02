@@ -39,6 +39,20 @@ Bool embeded - A body can be embeded in another rigidbody.
 }
 ```
 
+### Massive bodies
+
+There exist some object that are so massive that they project a gravitational field. These are typically moons and planets of the solar system. These will exort a gravitational pull on any object within a certain distance. These planets can be used for [gravity assist](https://en.wikipedia.org/wiki/Gravity_assist) resulting in increased acceleration.
+Exactly what we need to know to model massive object is unclear.
+
+* [Planet data](https://nssdc.gsfc.nasa.gov/planetary/factsheet/)
+* [Ecliptic coordinate system](https://en.wikipedia.org/wiki/Ecliptic_coordinate_system)
+
+```
+MassiveBody {
+Double mass
+}
+```
+
 ## Game Engine
 
 The game engine keeps track of all rigid bodies and is the authority on their positions. Each position comes with uncertainty the only way
